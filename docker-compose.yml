@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8084:8084"
+    environment:
+      - APP_ENV=docker
+    restart: unless-stopped
